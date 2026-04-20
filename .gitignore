@@ -1,0 +1,5 @@
+.idea/
+.gigaide/
+out/
+*.iml
+*.jar
